@@ -14,7 +14,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SipisProvider",
-            url: "https://dist.acrobits.net/sipisprovider-swift-package/debug/SipisProvider.xcframework-213358.zip",
-            checksum: "109ce38546a4cb02057ef2de721d0d065ca1c8c30c9be5c7e5e92b23dba2b161"),
+            url: "https://dist.acrobits.net/sipisprovider-swift-package/debug/SipisProvider.xcframework-214789.zip",
+            checksum: "f06bd588ca049bbf54f1eab6a432d6060697d3f94211fbe5a3979a8a48e364b1"),
     ]
 )
